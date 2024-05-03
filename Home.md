@@ -1,1 +1,1 @@
-Welcome to the Neptune3pro-klipper wiki!
+Добро пожаловать в Neptune3pro-klipper wiki!
