@@ -14,7 +14,7 @@
 
 3) [файл Printer.cfg - конфиг для принтера Neptune 3 pro и ТОЛЬКО!!!](https://disk.yandex.ru/d/i8CupUqCCTxOYg)
 
-4) [Готовая прошивка для принтера - ZNP_ROBIN_NANO.BIN](https://disk.yandex.ru/d/YPz2X5ulv71giw)
+4) [Готовая прошивка для принтера - ZNP_ROBIN_NANO.BIN](https://github.com/Konstant-3d/Neptune3pro-klipper/blob/main/files/wiki/simple-guide/ZNP_ROBIN_NANO.bin)
 
 **А так же 2 флешки.**
 
