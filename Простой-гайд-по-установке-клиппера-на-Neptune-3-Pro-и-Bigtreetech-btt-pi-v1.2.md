@@ -1,6 +1,6 @@
 # Привет! Знающим и понимающим тут делать нечего, это инструкция для людей совсем слабо разбирающихся ) 
 
-Эта инструкция базируется на [ЭТОЙ](https://3dtoday.ru/blogs/parkadiy/ustanovka-klipper-na-neptune-3-pro-volcano-pod-upravleniem-bigtreetech-btt-pi-v12-dlya-novickov-kotorye-voobshhe-nicego-ne-ponimayut), но без лишних манипуляций и с более свежей прошивкой. 
+Эта инструкция составлена @danilenko25 (мои только редакторские правки), базируется на [ЭТОЙ](https://3dtoday.ru/blogs/parkadiy/ustanovka-klipper-na-neptune-3-pro-volcano-pod-upravleniem-bigtreetech-btt-pi-v12-dlya-novickov-kotorye-voobshhe-nicego-ne-ponimayut), но без лишних манипуляций и с более свежей прошивкой.
 
 ## Шаг первый. Подготовка.
 
