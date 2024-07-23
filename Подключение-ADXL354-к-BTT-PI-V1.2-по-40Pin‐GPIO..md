@@ -87,8 +87,10 @@
 ![](https://github.com/Konstant-3d/Neptune3pro-klipper/blob/main/images/wiki/adxl345-btt/13_mainsail.jpg)
 
 Теперь можно выполнить проверку настройки.  
+  
 В консоли введём:
-    **ACCELEROMETER_QUERY CHIP=adxl345**
+
+    ACCELEROMETER_QUERY CHIP=adxl345
 
 >Пояснение из официальной документации Klipper: введите, ACCELEROMETER_QUERY CHIP=<chip>где <chip>— имя чипа, как оно было введено, например CHIP=bed(см.: bed-slinger ) для всех установленных чипов акселерометра.
 >Вы должны увидеть текущие измерения акселерометра, включая ускорение свободного падения, например
@@ -98,8 +100,9 @@
 
 ![](https://github.com/Konstant-3d/Neptune3pro-klipper/blob/main/images/wiki/adxl345-btt/14_accel_query.jpg)
 
-Пробуем выполнить:
-    **MEASURE_AXES_NOISE**
+Пробуем выполнить:  
+
+    MEASURE_AXES_NOISE
 
 >Пояснение из официальной документации Klipper: Далее попробуйте запустить MEASURE_AXES_NOISE в Octoprint, вы должны получить некоторые базовые цифры для шума акселерометра на осях (должны быть где-то в диапазоне ~1-100). Слишком высокий шум осей (например, 1000 и более) может указывать на проблемы с датчиком, проблемы с его питанием или слишком шумные несбалансированные вентиляторы на 3D-принтере.
 >_https://www.klipper3d.org/Measuring_Resonances.html_
